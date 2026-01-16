@@ -1,0 +1,149 @@
+html {
+  font-family: "Helvetica", sans-serif;
+  font-size: 22px;
+  color: seashell;
+  background-color: black;
+  opacity: 0.9;
+}
+header{
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+header .content{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 69px;
+}
+header a.logo{
+    flex: 0 1 auto;    
+    min-width: 0; 
+}
+header a.logo img{
+    height: auto;
+    padding-left: 10px;
+    min-width: 0;
+    max-width: 70%;
+    min-width: 40px;
+    display: block;
+}
+
+header nav ul{
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    list-style: none;
+    padding-right: 1rem;
+    flex-wrap: nowrap;
+}
+header nav ul li{
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+
+header a {
+    color: seashell;
+    white-space: nowrap;    
+}
+
+.main-content{
+    position: relative;
+    top: 69px;
+}
+
+#mission {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: grey;
+    background-image: url(../images/img-mission-background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    width: 100%;
+    
+}
+#mission .content{
+    background-color: black;
+    text-align: center;
+    width: 100%;
+    
+}
+#featured {
+    width: 100%;
+}
+#featured .content{
+    text-align: center;
+}
+#featured .content .images{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+#featured .content .images .image-container{
+    max-width: 300px;
+    max-height: 300px;
+    text-align: center;
+}
+#featured .content .images .image-container img{
+    object-fit: cover;
+    max-width: 300px;
+    max-height: 200px;
+
+}
+#location{
+    width: 100%;
+}
+#locations .content{
+    background-image: url(../images/img-locations-background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 500px;
+    width: 100%;
+    text-align: center;
+}
+#locations .content h2{
+    padding-top: 70px;
+    margin-bottom: 15px;
+}
+#locations .content .location-cards{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    align-items: center;
+}
+#locations .content .location-cards h3{
+    margin: 10px 10px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+#locations .content .location-cards .card{
+    min-width: 100px;
+    background-color: black;
+    line-height: 3;
+    flex: 0 1 300px;
+    white-space: nowrap; 
+
+}
+.card h3 {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.card span {
+  font-size: clamp(0.75rem, 2vw, 1rem);
+}
+#footer .content{
+    height: 200px;
+    width: 100%;
+    text-align: center;
+}
+
+#footer .content .copyright{
+   text-align: left;
+}
